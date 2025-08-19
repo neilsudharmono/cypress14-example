@@ -1,0 +1,10 @@
+{
+  "devDependencies": {
+    "cypress": "^14.5.4"
+  },
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run --e2e",
+    "cy:run:search": "cypress run --spec cypress/e2e/trip-destinations/search-and-render.cy.js"
+  }
+}

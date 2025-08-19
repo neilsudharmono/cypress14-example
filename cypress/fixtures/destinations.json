@@ -1,0 +1,23 @@
+{
+  "japan": {
+    "query": "jap",
+    "pick": "japan",
+    "selector": "japan",
+    "country": "Japan"
+  },
+  "bangkok": {
+    "query": "Bangkok",
+    "pick": "bangkok",
+    "selector": "bangkok",
+    "country": "Thailand"
+  },
+  "domesticCruise": {
+    "query": "Cruise",
+    "pick": "Domestic Cruise",
+    "selector": "domestic-cruise"
+  },
+  "noResult": {
+    "query": "Zzz",
+    "emptyText": "No results found"
+  }
+}
